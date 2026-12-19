@@ -11,3 +11,8 @@ An intelligent conversational IT Helpdesk assistant designed to automate employe
 - **Conversational AI & Workflows:** Botpress Cloud (aligned with IBM watsonx Assistant architecture)
 - **API & Data Layer:** RESTful APIs, OpenAPI 3.0, JSON, MockAPI
 - **Web Integration:** HTML5, JavaScript Webchat Embed
+
+
+## Live Demo
+Try the live AI IT Helpdesk Assistant here: [Launch Live Chatbot](https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=9322272e-bc59-4642-9a43-8d66b028ef9a)
+
