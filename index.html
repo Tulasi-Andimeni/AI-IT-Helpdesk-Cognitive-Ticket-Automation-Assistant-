@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI IT Helpdesk &amp; Cognitive Ticket Automation Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      text-align: center;
+    }
+    h1 { color: #0f62fe; font-size: 1.5rem; }
+    p { color: #333; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>AI IT Helpdesk Assistant</h1>
+    <p>Click the chat widget in the bottom-right corner to troubleshoot IT issues, raise support tickets via REST API, or generate an Agent Assist escalation summary.</p>
+  </div>
+
+  <!-- PASTE_YOUR_BOTPRESS_EMBED_SCRIPTS_HERE -->
+
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/9322272e-bc59-4642-9a43-8d66b028ef9a/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "9322272e-bc59-4642-9a43-8d66b028ef9a" })
+    )
+</script>
+</body>
+</html>
