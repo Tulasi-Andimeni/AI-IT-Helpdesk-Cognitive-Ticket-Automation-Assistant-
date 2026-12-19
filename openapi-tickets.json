@@ -4,9 +4,9 @@
     "title": "IT Helpdesk Ticket Automation API",
     "version": "1.0.0"
   },
-  "servers": [
+    "servers": [
     {
-      "url": "https://mockapi.io"
+      "url": "https://6b265c726a257f808130c29a.mockapi.io"
     }
   ],
   "paths": {
